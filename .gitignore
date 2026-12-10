@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.local
+
+# Django
+media/
+db.sqlite3
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# macOS
+.DS_Store
